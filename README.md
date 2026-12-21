@@ -62,3 +62,8 @@ Platform-focused GitHub search snapshots, ranked by stars:
 - [Claude Code skills](README-CLAUDE.md)
 - [Google Antigravity skills](README-GOOGLE-ANTIGRAVITY.md)
 - [ChatGPT / Codex skills](README-CHATGPT.md)
+
+## Cybersecurity and real-estate lists
+
+- [Cybersecurity engineering and architecture: top 50](README-CYBERSECURITY.md)
+- [Real estate: top 50 repositories, skills, and agents](README-REAL-ESTATE.md)
