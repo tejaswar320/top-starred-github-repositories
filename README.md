@@ -66,4 +66,5 @@ Platform-focused GitHub search snapshots, ranked by stars:
 ## Cybersecurity and real-estate lists
 
 - [Cybersecurity engineering and architecture: top 50](README-CYBERSECURITY.md)
+- [Security-sensitive / dual-use cybersecurity projects](README-CYBERSECURITY-DUAL-USE.md)
 - [Real estate: top 50 repositories, skills, and agents](README-REAL-ESTATE.md)
