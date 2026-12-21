@@ -54,3 +54,11 @@ A curated list of the 50 most-starred GitHub repositories, as of December 21, 20
 | 48 | [getify/You-Dont-Know-JS](https://github.com/getify/You-Dont-Know-JS) | 184,819 | Learn JavaScript in depth with a book series about the language and its behavior. |
 | 49 | [flutter/flutter](https://github.com/flutter/flutter) | 181,741 | Build applications for mobile and other platforms using Flutter's UI toolkit. |
 | 50 | [f/prompts.chat](https://github.com/f/prompts.chat) | 180,446 | Discover, share, and self-host community prompts for AI chat tools. |
+
+## AI agent skills lists
+
+Platform-focused GitHub search snapshots, ranked by stars:
+
+- [Claude Code skills](README-CLAUDE.md)
+- [Google Antigravity skills](README-GOOGLE-ANTIGRAVITY.md)
+- [ChatGPT / Codex skills](README-CHATGPT.md)
