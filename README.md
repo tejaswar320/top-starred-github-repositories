@@ -1,2 +1,56 @@
 # top-starred-github-repositories
-A curated list of the 50 most-starred GitHub repositories.
+
+A curated list of the 50 most-starred GitHub repositories, as of December 21, 2026.
+
+| Rank | Repository | Stars |
+| ---: | --- | ---: |
+| 1 | [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | 570,203 |
+| 2 | [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | 555,948 |
+| 3 | [morluto/rea](https://github.com/morluto/rea) | 505,793 |
+| 4 | [public-apis/public-apis](https://github.com/public-apis/public-apis) | 505,692 |
+| 5 | [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | 460,430 |
+| 6 | [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 404,040 |
+| 7 | [openclaw/openclaw](https://github.com/openclaw/openclaw) | 396,535 |
+| 8 | [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer) | 380,908 |
+| 9 | [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 374,200 |
+| 10 | [jwasham/coding-interview-university](https://github.com/jwasham/coding-interview-university) | 365,902 |
+| 11 | [mattpocock/skills](https://github.com/mattpocock/skills) | 353,964 |
+| 12 | [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | 348,245 |
+| 13 | [obra/superpowers](https://github.com/obra/superpowers) | 341,389 |
+| 14 | [vinta/awesome-python](https://github.com/vinta/awesome-python) | 341,372 |
+| 15 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 325,823 |
+| 16 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 298,032 |
+| 17 | [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) | 291,919 |
+| 18 | [996icu/996.ICU](https://github.com/996icu/996.ICU) | 277,199 |
+| 19 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 274,932 |
+| 20 | [trimstray/the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) | 267,581 |
+| 21 | [torvalds/linux](https://github.com/torvalds/linux) | 257,416 |
+| 22 | [react/react](https://github.com/react/react) | 251,532 |
+| 23 | [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | 242,254 |
+| 24 | [anomalyco/opencode](https://github.com/anomalyco/opencode) | 234,850 |
+| 25 | [TheAlgorithms/Python](https://github.com/TheAlgorithms/Python) | 226,883 |
+| 26 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 222,402 |
+| 27 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 217,286 |
+| 28 | [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | 217,113 |
+| 29 | [n8n-io/n8n](https://github.com/n8n-io/n8n) | 214,808 |
+| 30 | [ossu/computer-science](https://github.com/ossu/computer-science) | 213,801 |
+| 31 | [DigitalPlatDev/FreeDomain](https://github.com/DigitalPlatDev/FreeDomain) | 211,880 |
+| 32 | [vuejs/vue](https://github.com/vuejs/vue) | 210,604 |
+| 33 | [anthropics/skills](https://github.com/anthropics/skills) | 210,297 |
+| 34 | [massgravel/Microsoft-Activation-Scripts](https://github.com/massgravel/Microsoft-Activation-Scripts) | 204,058 |
+| 35 | [microsoft/markitdown](https://github.com/microsoft/markitdown) | 203,175 |
+| 36 | [avelino/awesome-go](https://github.com/avelino/awesome-go) | 200,806 |
+| 37 | [tensorflow/tensorflow](https://github.com/tensorflow/tensorflow) | 200,279 |
+| 38 | [stablyai/orca](https://github.com/stablyai/orca) | 199,585 |
+| 39 | [trekhleb/javascript-algorithms](https://github.com/trekhleb/javascript-algorithms) | 196,763 |
+| 40 | [521xueweihan/HelloGitHub](https://github.com/521xueweihan/HelloGitHub) | 196,721 |
+| 41 | [microsoft/vscode](https://github.com/microsoft/vscode) | 194,616 |
+| 42 | [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code) | 194,242 |
+| 43 | [ohmyzsh/ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) | 191,423 |
+| 44 | [ollama/ollama](https://github.com/ollama/ollama) | 190,893 |
+| 45 | [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | 188,652 |
+| 46 | [jackfrued/Python-100-Days](https://github.com/jackfrued/Python-100-Days) | 188,229 |
+| 47 | [CyC2018/CS-Notes](https://github.com/CyC2018/CS-Notes) | 186,721 |
+| 48 | [getify/You-Dont-Know-JS](https://github.com/getify/You-Dont-Know-JS) | 184,819 |
+| 49 | [flutter/flutter](https://github.com/flutter/flutter) | 181,741 |
+| 50 | [f/prompts.chat](https://github.com/f/prompts.chat) | 180,446 |
