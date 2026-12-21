@@ -10,40 +10,40 @@ Use security testing tools only on systems you own or are explicitly authorized 
 | 2 | [WerWolv/ImHex](https://github.com/WerWolv/ImHex) | 56,398 | 🔍 A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working at 3 AM. |
 | 3 | [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | 54,986 | Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach… |
 | 4 | [x64dbg/x64dbg](https://github.com/x64dbg/x64dbg) | 50,653 | An open-source user mode debugger for Windows. Optimized for reverse engineering and malware analysis. |
-| 5 | [GyulyVGC/sniffnet](https://github.com/GyulyVGC/sniffnet) | 44,123 | Comfortably monitor your network traffic 🕵️‍♂️ |
-| 6 | [mukul975/Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) | 37,911 | 817 structured cybersecurity skills for AI agents · Mapped to 6 frameworks: MITRE ATT&CK, NIST CSF 2.0, MITRE ATLAS, D3FEND, NIST AI RMF & MITRE F3 (Fight Fraud) · agentskills.io… |
-| 7 | [The-Art-of-Hacking/h4cker](https://github.com/The-Art-of-Hacking/h4cker) | 30,684 | This repository is maintained by Omar Santos (@santosomar) and includes thousands of resources related to ethical hacking, bug bounties, digital forensics and incident response (DFIR)… |
-| 8 | [smicallef/spiderfoot](https://github.com/smicallef/spiderfoot) | 25,685 | SpiderFoot automates OSINT for threat intelligence and mapping your attack surface. |
-| 9 | [chaitin/SafeLine](https://github.com/chaitin/SafeLine) | 23,676 | SafeLine is a self-hosted WAF(Web Application Firewall) / reverse proxy to protect your web apps from attacks and exploits. |
-| 10 | [farhanashrafdev/90DaysOfCyberSecurity](https://github.com/farhanashrafdev/90DaysOfCyberSecurity) | 22,295 | This repository contains a 90-day cybersecurity study plan, along with resources and materials for learning various cybersecurity concepts and technologies. The plan is organized into… |
-| 11 | [amark/gun](https://github.com/amark/gun) | 19,176 | An open source cybersecurity protocol for syncing decentralized graph data. |
-| 12 | [wazuh/wazuh](https://github.com/wazuh/wazuh) | 18,334 | Wazuh - The Open Source Security Platform. Unified XDR and SIEM protection for endpoints and cloud workloads. |
-| 13 | [crowdsecurity/crowdsec](https://github.com/crowdsecurity/crowdsec) | 16,206 | Open-source IDS/IPS, WAF and bot detection for Linux, Windows, Docker and Kubernetes, with a crowdsourced blocklist of malicious IPs. |
-| 14 | [mytechnotalent/Reverse-Engineering](https://github.com/mytechnotalent/Reverse-Engineering) | 15,405 | A FREE comprehensive reverse engineering tutorial covering x86, x64, 32-bit/64-bit ARM, 8-bit AVR and 32-bit RISC-V architectures. |
-| 15 | [openai/codex-security](https://github.com/openai/codex-security) | 14,825 | OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm: https://www.npmjs.com/package/@openai/codex-security |
-| 16 | [OpenNHP/opennhp](https://github.com/OpenNHP/opennhp) | 13,978 | Make your infrastructure invisible to attackers. OpenNHP implements the Network-infrastructure Hiding Protocol (NHP): authenticate before connection, cryptographically. IETF draft. |
-| 17 | [future-architect/vuls](https://github.com/future-architect/vuls) | 12,397 | Agent-less vulnerability scanner for Linux, FreeBSD, Container, WordPress, Programming language libraries, Network devices |
-| 18 | [1N3/Sn1per](https://github.com/1N3/Sn1per) | 11,676 | Automated penetration testing & attack surface management platform. Recon, scan, exploit, report - 600+ exploits, 90+ integrations, 10K+ detections. |
-| 19 | [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb) | 11,426 | 🛡️ Open-source and cloud-native Web Application Firewall (WAF) |
-| 20 | [A-poc/RedTeam-Tools](https://github.com/A-poc/RedTeam-Tools) | 11,029 | Tools and Techniques for Red Team / Penetration Testing |
-| 21 | [OpenCTI-Platform/opencti](https://github.com/OpenCTI-Platform/opencti) | 10,658 | Open Cyber Threat Intelligence Platform |
-| 22 | [flowsint/flowsint](https://github.com/flowsint/flowsint) | 10,418 | A modern platform for visual, flexible, and extensible graph-based investigations. For cybersecurity analysts and investigators. |
-| 23 | [CarterPerez-dev/Cybersecurity-Projects](https://github.com/CarterPerez-dev/Cybersecurity-Projects) | 10,141 | Building 70 Projects ranging from beginner to advanced so anyone can — learn from, build upon, use as a reference, or even copy directly. Owned by my cybersecurity company 👇 |
-| 24 | [aliasrobotics/cai](https://github.com/aliasrobotics/cai) | 9,905 | Cybersecurity AI (CAI), the framework for AI Security |
-| 25 | [meirwah/awesome-incident-response](https://github.com/meirwah/awesome-incident-response) | 9,682 | A curated list of tools for incident response |
-| 26 | [jivoi/awesome-ml-for-cybersecurity](https://github.com/jivoi/awesome-ml-for-cybersecurity) | 9,630 | :octocat: Machine Learning for Cyber Security |
-| 27 | [toniblyx/my-arsenal-of-aws-security-tools](https://github.com/toniblyx/my-arsenal-of-aws-security-tools) | 9,548 | List of open source tools for AWS security: defensive, offensive, auditing, DFIR, etc. |
-| 28 | [berty/berty](https://github.com/berty/berty) | 9,390 | Berty is a secure peer-to-peer messaging app that works with or without internet access, cellular data or trust in the network |
-| 29 | [beenuar/AiSOC](https://github.com/beenuar/AiSOC) | 9,263 | Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no… |
-| 30 | [ntop/ntopng](https://github.com/ntop/ntopng) | 8,420 | Web-based Traffic and Cybersecurity Network Traffic Monitoring |
-| 31 | [nccgroup/ScoutSuite](https://github.com/nccgroup/ScoutSuite) | 7,913 | Multi-Cloud Security Auditing Tool |
-| 32 | [apache/caldera](https://github.com/apache/caldera) | 7,654 | Automated Adversary Emulation Platform |
-| 33 | [microsoft/Security-101](https://github.com/microsoft/Security-101) | 7,152 | 8 Lessons, Kick-start Your Cybersecurity Learning. |
-| 34 | [infobyte/faraday](https://github.com/infobyte/faraday) | 7,072 | Open-source and AI-powered cybersecurity tools for offensive security, vulnerability management, and autonomous pentesting. Built by hackers in Latin America, used worldwide. |
-| 35 | [OISF/suricata](https://github.com/OISF/suricata) | 7,052 | Suricata is a network Intrusion Detection System, Intrusion Prevention System and Network Security Monitoring engine developed by the OISF and the Suricata community. |
-| 36 | [sottlmarek/DevSecOps](https://github.com/sottlmarek/DevSecOps) | 6,992 | Ultimate DevSecOps library |
-| 37 | [MISP/MISP](https://github.com/MISP/MISP) | 6,811 | MISP (core software) - Open Source Threat Intelligence and Sharing Platform |
-| 38 | [jiwoochris/artex-global](https://github.com/jiwoochris/artex-global) | 6,733 | LLM multi-agent framework for authorized penetration testing, defensive security, and detection engineering. |
+| 5 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 48,044 | AI autonomous penetration-testing system for authorized, evidence-backed security assessments. |
+| 6 | [GyulyVGC/sniffnet](https://github.com/GyulyVGC/sniffnet) | 44,123 | Comfortably monitor your network traffic 🕵️‍♂️ |
+| 7 | [mukul975/Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) | 37,911 | 817 structured cybersecurity skills for AI agents · Mapped to 6 frameworks: MITRE ATT&CK, NIST CSF 2.0, MITRE ATLAS, D3FEND, NIST AI RMF & MITRE F3 (Fight Fraud) · agentskills.io… |
+| 8 | [The-Art-of-Hacking/h4cker](https://github.com/The-Art-of-Hacking/h4cker) | 30,684 | This repository is maintained by Omar Santos (@santosomar) and includes thousands of resources related to ethical hacking, bug bounties, digital forensics and incident response (DFIR)… |
+| 9 | [smicallef/spiderfoot](https://github.com/smicallef/spiderfoot) | 25,685 | SpiderFoot automates OSINT for threat intelligence and mapping your attack surface. |
+| 10 | [chaitin/SafeLine](https://github.com/chaitin/SafeLine) | 23,676 | SafeLine is a self-hosted WAF(Web Application Firewall) / reverse proxy to protect your web apps from attacks and exploits. |
+| 11 | [farhanashrafdev/90DaysOfCyberSecurity](https://github.com/farhanashrafdev/90DaysOfCyberSecurity) | 22,295 | This repository contains a 90-day cybersecurity study plan, along with resources and materials for learning various cybersecurity concepts and technologies. The plan is organized into… |
+| 12 | [amark/gun](https://github.com/amark/gun) | 19,176 | An open source cybersecurity protocol for syncing decentralized graph data. |
+| 13 | [wazuh/wazuh](https://github.com/wazuh/wazuh) | 18,334 | Wazuh - The Open Source Security Platform. Unified XDR and SIEM protection for endpoints and cloud workloads. |
+| 14 | [crowdsecurity/crowdsec](https://github.com/crowdsecurity/crowdsec) | 16,206 | Open-source IDS/IPS, WAF and bot detection for Linux, Windows, Docker and Kubernetes, with a crowdsourced blocklist of malicious IPs. |
+| 15 | [mytechnotalent/Reverse-Engineering](https://github.com/mytechnotalent/Reverse-Engineering) | 15,405 | A FREE comprehensive reverse engineering tutorial covering x86, x64, 32-bit/64-bit ARM, 8-bit AVR and 32-bit RISC-V architectures. |
+| 16 | [openai/codex-security](https://github.com/openai/codex-security) | 14,825 | OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm: https://www.npmjs.com/package/@openai/codex-security |
+| 17 | [OpenNHP/opennhp](https://github.com/OpenNHP/opennhp) | 13,978 | Make your infrastructure invisible to attackers. OpenNHP implements the Network-infrastructure Hiding Protocol (NHP): authenticate before connection, cryptographically. IETF draft. |
+| 18 | [future-architect/vuls](https://github.com/future-architect/vuls) | 12,397 | Agent-less vulnerability scanner for Linux, FreeBSD, Container, WordPress, Programming language libraries, Network devices |
+| 19 | [1N3/Sn1per](https://github.com/1N3/Sn1per) | 11,676 | Automated penetration testing & attack surface management platform. Recon, scan, exploit, report - 600+ exploits, 90+ integrations, 10K+ detections. |
+| 20 | [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb) | 11,426 | 🛡️ Open-source and cloud-native Web Application Firewall (WAF) |
+| 21 | [A-poc/RedTeam-Tools](https://github.com/A-poc/RedTeam-Tools) | 11,029 | Tools and Techniques for Red Team / Penetration Testing |
+| 22 | [OpenCTI-Platform/opencti](https://github.com/OpenCTI-Platform/opencti) | 10,658 | Open Cyber Threat Intelligence Platform |
+| 23 | [flowsint/flowsint](https://github.com/flowsint/flowsint) | 10,418 | A modern platform for visual, flexible, and extensible graph-based investigations. For cybersecurity analysts and investigators. |
+| 24 | [CarterPerez-dev/Cybersecurity-Projects](https://github.com/CarterPerez-dev/Cybersecurity-Projects) | 10,141 | Building 70 Projects ranging from beginner to advanced so anyone can — learn from, build upon, use as a reference, or even copy directly. Owned by my cybersecurity company 👇 |
+| 25 | [aliasrobotics/cai](https://github.com/aliasrobotics/cai) | 9,905 | Cybersecurity AI (CAI), the framework for AI Security |
+| 26 | [meirwah/awesome-incident-response](https://github.com/meirwah/awesome-incident-response) | 9,682 | A curated list of tools for incident response |
+| 27 | [jivoi/awesome-ml-for-cybersecurity](https://github.com/jivoi/awesome-ml-for-cybersecurity) | 9,630 | :octocat: Machine Learning for Cyber Security |
+| 28 | [toniblyx/my-arsenal-of-aws-security-tools](https://github.com/toniblyx/my-arsenal-of-aws-security-tools) | 9,548 | List of open source tools for AWS security: defensive, offensive, auditing, DFIR, etc. |
+| 29 | [berty/berty](https://github.com/berty/berty) | 9,390 | Berty is a secure peer-to-peer messaging app that works with or without internet access, cellular data or trust in the network |
+| 30 | [beenuar/AiSOC](https://github.com/beenuar/AiSOC) | 9,263 | Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no… |
+| 31 | [ntop/ntopng](https://github.com/ntop/ntopng) | 8,420 | Web-based Traffic and Cybersecurity Network Traffic Monitoring |
+| 32 | [nccgroup/ScoutSuite](https://github.com/nccgroup/ScoutSuite) | 7,913 | Multi-Cloud Security Auditing Tool |
+| 33 | [apache/caldera](https://github.com/apache/caldera) | 7,654 | Automated Adversary Emulation Platform |
+| 34 | [microsoft/Security-101](https://github.com/microsoft/Security-101) | 7,152 | 8 Lessons, Kick-start Your Cybersecurity Learning. |
+| 35 | [infobyte/faraday](https://github.com/infobyte/faraday) | 7,072 | Open-source and AI-powered cybersecurity tools for offensive security, vulnerability management, and autonomous pentesting. Built by hackers in Latin America, used worldwide. |
+| 36 | [OISF/suricata](https://github.com/OISF/suricata) | 7,052 | Suricata is a network Intrusion Detection System, Intrusion Prevention System and Network Security Monitoring engine developed by the OISF and the Suricata community. |
+| 37 | [sottlmarek/DevSecOps](https://github.com/sottlmarek/DevSecOps) | 6,992 | Ultimate DevSecOps library |
+| 38 | [MISP/MISP](https://github.com/MISP/MISP) | 6,811 | MISP (core software) - Open Source Threat Intelligence and Sharing Platform |
 | 39 | [decalage2/awesome-security-hardening](https://github.com/decalage2/awesome-security-hardening) | 6,642 | A collection of awesome security hardening guides, tools and other resources |
 | 40 | [fr0gger/Awesome-GPT-Agents](https://github.com/fr0gger/Awesome-GPT-Agents) | 6,612 | A curated list of GPT agents for cybersecurity |
 | 41 | [infinition/Bjorn](https://github.com/infinition/Bjorn) | 6,438 | Bjorn is a powerful network scanning and offensive security tool for the Raspberry Pi with a 2.13-inch e-Paper HAT. It discovers network targets, identifies open ports, exposed services… |
